@@ -68,10 +68,9 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);min-h
 .bank-option:hover{border-color:hsl(346 97% 55%/.35);background:hsl(346 97% 55%/.04)}
 .bank-option.selected{border-color:var(--primary);background:hsl(346 97% 55%/.06);box-shadow:0 8px 20px hsl(346 97% 55%/.12)}
 .bank-option.error{border-color:hsl(0 84% 60%)}
-.bank-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:22px;font-weight:900;color:#fff}
-.bank-icon.cashapp{background:#00D632}
-.bank-icon.venmo{background:#008CFF}
-.bank-icon.paypal{background:#fff;border:1px solid var(--border)}
+.bank-icon{width:44px;height:44px;border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:22px;font-weight:900;color:#fff;overflow:hidden}
+.bank-icon.cashapp,.bank-icon.venmo,.bank-icon.paypal{background:#fff;border:1px solid var(--border)}
+.bank-icon img{width:100%;height:100%;object-fit:contain;display:block}
 .bank-icon.paypal svg{width:24px;height:24px}
 .bank-meta{flex:1;min-width:0}
 .bank-meta strong{display:block;font-size:14px;font-weight:800;color:var(--fg)}
@@ -161,7 +160,7 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);min-h
       <div class="bank-section-label">Elige cómo recibir:</div>
       <div class="bank-list" id="bankList" role="listbox" aria-label="Método de pago">
         <button type="button" class="bank-option" data-bank="spei" role="option" aria-selected="false" onclick="selectBank('spei')">
-          <span class="bank-icon cashapp">SP</span>
+          <span class="bank-icon cashapp"><img src="/images/spei-logo.png" alt="SPEI" width="44" height="44"></span>
           <span class="bank-meta">
             <strong>SPEI</strong>
             <span>Transferencia inmediata · CLABE</span>
@@ -169,7 +168,7 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);min-h
           <svg class="bank-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m9 18 6-6-6-6"></path></svg>
         </button>
         <button type="button" class="bank-option" data-bank="mercadopago" role="option" aria-selected="false" onclick="selectBank('mercadopago')">
-          <span class="bank-icon venmo">MP</span>
+          <span class="bank-icon venmo"><img src="/images/mercadopago-logo.png" alt="Mercado Pago" width="44" height="44"></span>
           <span class="bank-meta">
             <strong>Mercado Pago</strong>
             <span>Transferencia inmediata · Mercado Pago</span>
