@@ -32,8 +32,8 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);min-h
 @keyframes slideIn{from{opacity:0;transform:translateX(20px)}to{opacity:1;transform:translateX(0)}}
 @keyframes slideOut{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-20px)}}
 @keyframes modal-in{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:scale(1)}}
-@keyframes toast-in{from{transform:translateX(130%);opacity:0}to{transform:translateX(0);opacity:1}}
-@keyframes toast-out{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(130%)}}
+@keyframes toast-in{from{transform:translateY(120%);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes toast-out{from{opacity:1;transform:translateY(0)}to{opacity:0;transform:translateY(120%)}}
 @keyframes pulse-balance{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
 
 /* Header */
@@ -130,9 +130,9 @@ body{font-family:'Poppins',sans-serif;background:var(--bg);color:var(--fg);min-h
 .block-bd p{font-size:15px;color:hsl(220 10% 45%/.9);line-height:1.55;margin-bottom:16px}
 .block-ok{background:var(--primary);color:#fff;border:none;border-radius:.875rem;padding:12px 24px;font-size:14px;font-weight:700;font-family:'Poppins',sans-serif;cursor:pointer}
 
-/* Toast */
-.toast-wrap{position:fixed;top:16px;right:16px;z-index:50;max-width:280px;display:flex;flex-direction:column;gap:8px;pointer-events:none}
-.notif{background:var(--card);border:1px solid var(--border);border-radius:1rem;padding:12px;box-shadow:0 10px 15px -3px rgb(0 0 0/.1);animation:toast-in .3s ease;pointer-events:auto}
+/* Toast — acima do botão Continuar */
+.toast-wrap{position:fixed;left:50%;bottom:108px;transform:translateX(-50%);z-index:50;width:min(calc(100% - 24px),340px);display:flex;flex-direction:column;gap:8px;pointer-events:none}
+.notif{background:var(--card);border:1px solid var(--border);border-radius:1rem;padding:12px;box-shadow:0 10px 24px -4px rgb(0 0 0/.16);animation:toast-in .3s ease;pointer-events:auto}
 .notif.out{animation:toast-out .3s ease forwards}
 .notif-in{display:flex;align-items:flex-start;gap:10px}
 .notif-ic{width:32px;height:32px;background:hsl(142 71% 45%/.1);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
